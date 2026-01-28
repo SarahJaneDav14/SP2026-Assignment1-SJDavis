@@ -27,3 +27,5 @@ C:\Users\sarah\Documents\MIS_521\SP2026-Assignment1-SJDavis\SP2026-Assignment1-S
 C:\Users\sarah\Documents\MIS_521\SP2026-Assignment1-SJDavis\SP2026-Assignment1-SJDavis\obj\Debug\net8.0\SP2026-Assignment1-SJDavis.pdb
 C:\Users\sarah\Documents\MIS_521\SP2026-Assignment1-SJDavis\SP2026-Assignment1-SJDavis\obj\Debug\net8.0\SP2026-Assignment1-SJDavis.genruntimeconfig.cache
 C:\Users\sarah\Documents\MIS_521\SP2026-Assignment1-SJDavis\SP2026-Assignment1-SJDavis\obj\Debug\net8.0\ref\SP2026-Assignment1-SJDavis.dll
+C:\Users\sarah\Documents\MIS_521\SP2026-Assignment1-SJDavis\SP2026-Assignment1-SJDavis\bin\Debug\net8.0\SP2026-Assignment1-SJDavis.staticwebassets.runtime.json
+C:\Users\sarah\Documents\MIS_521\SP2026-Assignment1-SJDavis\SP2026-Assignment1-SJDavis\obj\Debug\net8.0\SP2026-Assignment1-SJDavis.sourcelink.json
