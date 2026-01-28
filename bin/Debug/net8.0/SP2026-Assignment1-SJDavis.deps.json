@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SP2026-Assignment1-SJDavis/1.0.0": {
+        "runtime": {
+          "SP2026-Assignment1-SJDavis.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SP2026-Assignment1-SJDavis/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
