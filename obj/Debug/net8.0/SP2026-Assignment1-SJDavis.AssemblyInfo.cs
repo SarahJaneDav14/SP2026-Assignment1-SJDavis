@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SP2026-Assignment1-SJDavis")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dcd0675c3298fc2882c8b8e765a044a5ea1721b0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8251d0e0f9202f09b8aa1d992c937e331bd2251d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SP2026-Assignment1-SJDavis")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SP2026-Assignment1-SJDavis")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
